@@ -2,7 +2,7 @@
 
 ## Sobre o Projeto
 
-O **Projeto Alexandria** é uma API RESTful robusta e escalável para o gerenciamento de livros, autores e editoras. Construída com Django e Django Rest Framework, nossa API é a espinha dorsal de uma futura plataforma social para amantes de livros, inspirada em comunidades como o _Goodreads_.
+O **Projeto Alexandria** é uma API RESTful robusta e escalável para o gerenciamento de livros, autores e editoras. Construída com Django e Django Rest Framework, nossa API é uma futura plataforma social para amantes de livros, inspirada em comunidades como o _Goodreads_.
 
 ## Objetivo
 
